@@ -1,13 +1,16 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Food Delivery</title>
+
     <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
     <!-- Meta Pixel Code -->
     <script>
-      ! function(f, b, e, v, n, t, s) {
+      !function(f, b, e, v, n, t, s) {
         if (f.fbq) return;
         n = f.fbq = function() {
           n.callMethod ?
@@ -25,13 +28,25 @@
         s.parentNode.insertBefore(t, s)
       }(window, document, 'script',
         'https://connect.facebook.net/en_US/fbevents.js');
+
       fbq('init', '1166351369594189');
       fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1166351369594189&ev=PageView&noscript=1" /></noscript>
     <!-- End Meta Pixel Code -->
   </head>
+
   <body>
+    <!-- Meta Pixel noscript fallback -->
+    <noscript>
+      <img
+        height="1"
+        width="1"
+        style="display:none"
+        src="https://www.facebook.com/tr?id=1166351369594189&ev=PageView&noscript=1"
+        alt=""
+      />
+    </noscript>
+
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
